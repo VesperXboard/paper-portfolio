@@ -1,0 +1,487 @@
+{
+  "period": "2026-11-20",
+  "planned_entry": "2026-11-20",
+  "actual_entry": "2026-11-20",
+  "end": "2026-12-01",
+  "next_period": "2026-12-01",
+  "generated_at": "2026-12-02T20:07:02+08:00",
+  "portfolio": {
+    "gross_return": 0.054967783239600054,
+    "one_way_turnover": 1.0,
+    "cost": 0.006,
+    "net_return": 0.04863797654016255,
+    "cost_rule": "one-way turnover x 2 x 30bp, deducted at the period start"
+  },
+  "benchmarks": {
+    "window": [
+      "2026-11-20",
+      "2026-12-01"
+    ],
+    "spy": {
+      "return": 0.07138197474666952,
+      "basis": "total",
+      "last_price_date": "2026-12-01"
+    },
+    "pool_ew": {
+      "return": 0.08025194587010409,
+      "companies": 872,
+      "cash_converted": 1
+    }
+  },
+  "holdings": [
+    {
+      "ticker": "R",
+      "weight_start": 0.02,
+      "return": 0.07639404630657043,
+      "weight_end": 0.020406197485977717,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "EQNR",
+      "weight_start": 0.02,
+      "return": 0.023912490460442637,
+      "weight_end": 0.019411256091938795,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "SU",
+      "weight_start": 0.02,
+      "return": 0.0473205891570041,
+      "weight_end": 0.01985502506893409,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "COP",
+      "weight_start": 0.02,
+      "return": 0.028504260946224047,
+      "weight_end": 0.019498306531937654,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "ANF",
+      "weight_start": 0.02,
+      "return": 0.38754350348027855,
+      "weight_end": 0.026304945525813184,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "CART",
+      "weight_start": 0.02,
+      "return": -0.002442854650148374,
+      "weight_end": 0.01891161343878291,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "CROX",
+      "weight_start": 0.02,
+      "return": 0.04758518135385015,
+      "weight_end": 0.019860041187929372,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "E",
+      "weight_start": 0.02,
+      "return": 0.04500066647319567,
+      "weight_end": 0.0198110441489351,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "THC",
+      "weight_start": 0.02,
+      "return": 0.03373988373418446,
+      "weight_end": 0.0195975630755239,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "MAS",
+      "weight_start": 0.02,
+      "return": 0.04261501210653762,
+      "weight_end": 0.019765817092629513,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "XOM",
+      "weight_start": 0.02,
+      "return": 0.013250828176761154,
+      "weight_end": 0.019209133099122054,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "PAYC",
+      "weight_start": 0.02,
+      "return": -0.01594879354921508,
+      "weight_end": 0.018655568863514597,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "MGA",
+      "weight_start": 0.02,
+      "return": 0.09653169314881294,
+      "weight_end": 0.020787965482350148,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "APA",
+      "weight_start": 0.02,
+      "return": 0.0570730624028426,
+      "weight_end": 0.020039911724257165,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "VLO",
+      "weight_start": 0.02,
+      "return": 0.05550573387284552,
+      "weight_end": 0.02001019842770162,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "FTI",
+      "weight_start": 0.02,
+      "return": 0.05586782490206099,
+      "weight_end": 0.020017062922238194,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "EOG",
+      "weight_start": 0.02,
+      "return": 0.027254374158815597,
+      "weight_end": 0.019474611272096255,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "DINO",
+      "weight_start": 0.02,
+      "return": 0.05469733379105146,
+      "weight_end": 0.019994872839666857,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "SHEL",
+      "weight_start": 0.02,
+      "return": 0.041461850822825275,
+      "weight_end": 0.019743955547622493,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "ETSY",
+      "weight_start": 0.02,
+      "return": 0.06743335075797185,
+      "weight_end": 0.020236321292771472,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "FMX",
+      "weight_start": 0.02,
+      "return": 0.0007139457401237337,
+      "weight_end": 0.0189714598234863,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "BP",
+      "weight_start": 0.02,
+      "return": 0.038830409356725104,
+      "weight_end": 0.019694068877945822,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "SWK",
+      "weight_start": 0.02,
+      "return": 0.05402363574253455,
+      "weight_end": 0.019982100922661995,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "CVX",
+      "weight_start": 0.02,
+      "return": 0.02514757402697132,
+      "weight_end": 0.019434670713430573,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "COKE",
+      "weight_start": 0.02,
+      "return": 0.06468600953895076,
+      "weight_end": 0.020184237404283722,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "AIT",
+      "weight_start": 0.02,
+      "return": 0.10294919815266002,
+      "weight_end": 0.020909628060218455,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "VRSN",
+      "weight_start": 0.02,
+      "return": 0.0684328868902142,
+      "weight_end": 0.02025527042369513,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "NICE",
+      "weight_start": 0.02,
+      "return": 0.04517718845341445,
+      "weight_end": 0.019814390639378187,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "RL",
+      "weight_start": 0.02,
+      "return": 0.11277785353879732,
+      "weight_end": 0.021095958970835563,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "NUE",
+      "weight_start": 0.02,
+      "return": 0.12190134379434081,
+      "weight_end": 0.021268921413869168,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "SSD",
+      "weight_start": 0.02,
+      "return": 0.03794441196790155,
+      "weight_end": 0.019677272205992434,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "PSX",
+      "weight_start": 0.02,
+      "return": 0.04805080850708232,
+      "weight_end": 0.019868868512528847,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "EXEL",
+      "weight_start": 0.02,
+      "return": 0.04332353396255617,
+      "weight_end": 0.0197792491967615,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "KOF",
+      "weight_start": 0.02,
+      "return": -0.00979886539453334,
+      "weight_end": 0.018772158739573115,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "MUSA",
+      "weight_start": 0.02,
+      "return": -0.023905246147175818,
+      "weight_end": 0.01850473103274164,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "IAG",
+      "weight_start": 0.02,
+      "return": 0.19182825484764554,
+      "weight_end": 0.02259459054167083,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "NEM",
+      "weight_start": 0.02,
+      "return": 0.12317138719345522,
+      "weight_end": 0.021292998801241404,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "TTE",
+      "weight_start": 0.02,
+      "return": 0.030868544600938908,
+      "weight_end": 0.0195431284438913,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "CHRD",
+      "weight_start": 0.02,
+      "return": -0.01611957796014063,
+      "weight_end": 0.01865233114547924,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "CHE",
+      "weight_start": 0.02,
+      "return": -0.011957928507628779,
+      "weight_end": 0.01873122738323415,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "TTC",
+      "weight_start": 0.02,
+      "return": 0.053461614758976594,
+      "weight_end": 0.019971446171066984,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "ADT",
+      "weight_start": 0.02,
+      "return": 0.007092198581560405,
+      "weight_end": 0.01909237826180771,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "ABNB",
+      "weight_start": 0.02,
+      "return": 0.0832355012913828,
+      "weight_end": 0.020535897275743873,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "EMBJ",
+      "weight_start": 0.02,
+      "return": 0.0852757248436613,
+      "weight_end": 0.020574575680614462,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "DXCM",
+      "weight_start": 0.02,
+      "return": 0.06933938477054968,
+      "weight_end": 0.020272455742426886,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "KEX",
+      "weight_start": 0.02,
+      "return": 0.08332655220115548,
+      "weight_end": 0.020537623412052855,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "OXY",
+      "weight_start": 0.02,
+      "return": 0.036363636363636376,
+      "weight_end": 0.019647303980812877,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "RELX",
+      "weight_start": 0.02,
+      "return": 0.03373118837571365,
+      "weight_end": 0.01959739822957109,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "WST",
+      "weight_start": 0.02,
+      "return": -0.052779912887522484,
+      "weight_end": 0.0179573272693456,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    },
+    {
+      "ticker": "BWA",
+      "weight_start": 0.02,
+      "return": 0.11799786752314723,
+      "weight_end": 0.02119491960389528,
+      "return_basis": "total",
+      "last_price_date": "2026-12-01",
+      "event": null
+    }
+  ],
+  "events": [],
+  "notes": [
+    "持有到下一期建仓日 2026-12-01 收盘（规则补充 2026-11-20：相邻两期首尾相接）"
+  ]
+}
